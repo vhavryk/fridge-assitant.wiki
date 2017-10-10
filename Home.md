@@ -1,6 +1,4 @@
-<!DOCTYPE html>
-<!-- saved from url=(0040)file:///E:/Downloads/privacy_policy.html -->
-<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">  <meta name="viewport" content="width=device-width"> <title>Privacy Policy</title> <style>body{font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; padding:1em;}</style></head> <body><h2>Privacy Policy</h2> <p> Vitalij Gavryk built the Fridge Assistant app as an Ad Supported app. This SERVICE is provided by Vitalij Gavryk at no cost and is intended for use as is.
+ <body><h2>Privacy Policy</h2> <p> Vitalij Gavryk built the Fridge Assistant app as an Ad Supported app. This SERVICE is provided by Vitalij Gavryk at no cost and is intended for use as is.
                   </p> <p>This page is used to inform website visitors regarding my policies with the collection, use, and
                     disclosure of Personal Information if anyone decided to use my Service.
                   </p> <p>If you choose to use my Service, then you agree to the collection and use of information in relation
